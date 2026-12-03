@@ -1,0 +1,109 @@
+# E-commerce Delivery Delay Prediction
+
+## Project Overview
+This project uses Machine Learning to predict whether an e-commerce order will be delivered on time or experience a delay. A Decision Tree Classifier is used to identify patterns in delivery-related data and evaluate the model's predictive performance.
+
+The project demonstrates a practical application of classification in e-commerce operations, helping businesses identify potentially delayed orders and improve delivery planning.
+
+## Business Problem
+Late deliveries can reduce customer satisfaction and affect business performance. Predicting delivery delays can help e-commerce companies identify at-risk orders and take preventive action.
+
+**Objective:** Predict whether an order will be delivered on time or late using historical order-related information.
+
+## Dataset
+The dataset contains order-related features such as:
+
+- Warehouse block
+- Mode of shipment
+- Customer care calls
+- Customer rating
+- Cost of the product
+- Prior purchases
+- Product importance
+- Gender
+- Discount offered
+- Product weight
+
+**Target Variable:** `Reached.on.Time_Y.N`
+
+- `0` = Delivered on time
+- `1` = Delivery delayed
+
+*Note: The sample dataset used for practice is synthetic. Results from it are illustrative and should not be interpreted as real-world business performance.*
+
+## Tools and Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Kaggle Notebooks
+
+## Project Workflow
+
+1. Data loading and understanding
+2. Exploratory Data Analysis (EDA)
+3. Data cleaning and preprocessing
+4. Train-test splitting
+5. Baseline model development
+6. Decision Tree Classification
+7. Model evaluation
+8. Hyperparameter tuning using GridSearchCV
+9. Stratified cross-validation
+10. Cost-complexity pruning
+11. Feature importance analysis
+12. Business insights and recommendations
+
+## Model Evaluation
+
+The model is evaluated using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+- Cross-validation
+
+Special attention is given to **recall for the delayed-delivery class**, because failing to identify an order that will be late can create operational problems.
+
+## Key Learning Outcomes
+
+- Understanding classification problems
+- Applying Decision Tree algorithms
+- Performing data preprocessing using Scikit-learn
+- Evaluating classification models
+- Understanding overfitting and underfitting
+- Applying hyperparameter tuning and cross-validation
+- Interpreting model results for business decisions
+
+## Repository Structure
+
+```text
+ecommerce-delivery-delay-prediction/
+│
+├── data/
+│   └── ecommerce_delivery_delay_sample.csv
+│
+├── notebooks/
+│   └── ecommerce_delivery_delay_prediction.ipynb
+│
+├── reports/
+│   └── findings_template.md
+│
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+
+
+## Future Improvements
+
+- Experiment with Random Forest and XGBoost.
+- Compare multiple classification algorithms.
+- Perform feature selection.
+- Improve model performance through additional tuning.
+- Develop a simple delivery-delay prediction dashboard.
+
